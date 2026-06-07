@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Opening – CV Application Specialist</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #0f0e0d;
+    --paper: #f5f0e8;
+    --accent: #c8440a;
+    --muted: #7a7060;
+    --rule: #d4cabb;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    padding: 3rem 1.5rem;
+  }
+
+  .page {
+    max-width: 720px;
+    margin: 0 auto;
+    animation: fadeUp 0.6s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── Header ── */
+  .stamp {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.2rem;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.4rem;
+  }
+
+  h1 span {
+    color: var(--accent);
+  }
+
+  .subtitle {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    margin-bottom: 2.4rem;
+  }
+
+  hr.thick {
+    border: none;
+    border-top: 3px solid var(--ink);
+    margin-bottom: 0.3rem;
+  }
+  hr.thin {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin-bottom: 2.4rem;
+  }
+
+  /* ── Compensation banner ── */
+  .comp-banner {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    border: 2px solid var(--ink);
+    margin-bottom: 2.4rem;
+    overflow: hidden;
+  }
+
+  .comp-label {
+    background: var(--ink);
+    color: var(--paper);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    transform: rotate(180deg);
+    padding: 1rem 0.6rem;
+    white-space: nowrap;
+  }
+
+  .comp-body {
+    padding: 1.2rem 1.4rem;
+    flex: 1;
+  }
+
+  .comp-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+
+  .comp-note {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  .comp-bonus {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.6rem;
+    margin-top: 0.6rem;
+  }
+
+  /* ── Sections ── */
+  section {
+    margin-bottom: 2.2rem;
+  }
+
+  h2 {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  p {
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: #2a2520;
+    margin-bottom: 0.8rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    font-size: 0.93rem;
+    line-height: 1.6;
+    color: #2a2520;
+    padding: 0.45rem 0 0.45rem 1.4rem;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+
+  ul li:last-child { border-bottom: none; }
+
+  ul li strong { font-weight: 500; color: var(--ink); }
+
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  /* ── Apply CTA ── */
+  .apply-box {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 1.6rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .apply-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+
+  .apply-sub {
+    font-size: 0.8rem;
+    color: #b0a898;
+    font-family: 'IBM Plex Mono', monospace;
+    margin-top: 0.2rem;
+  }
+
+  .apply-tag {
+    background: var(--accent);
+    color: #fff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.55rem 1.1rem;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .apply-tag:hover {
+    background: #a8360a;
+  }
+
+  /* ── Footer ── */
+  .footer {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="stamp">📄 Job Opening · Remote · Immediate Start</div>
+
+  <h1>CV Application<br><span>Specialist</span></h1>
+  <p class="subtitle">Part-time / Freelance · Flexible Hours · Performance Bonuses</p>
+
+  <hr class="thick">
+  <hr class="thin">
+
+  <!-- Compensation -->
+  <div class="comp-banner">
+    <div class="comp-label">Compensation</div>
+    <div class="comp-body">
+      <div class="comp-amount">PKR 50,000</div>
+      <div class="comp-note">per month · fixed retainer (paid by two clients, PKR 25,000 each)</div>
+      <div class="comp-bonus">+ Interview Bonus for Every Successful Shortlist</div>
+    </div>
+  </div>
+
+  <!-- About the Role -->
+  <section>
+    <h2>About the Role</h2>
+    <p>We are two professionals looking to hire a dedicated individual to manage our job application process on our behalf. You will be working with two distinct clients — one in <strong>Customer Success</strong> and one in <strong>Full Stack Development</strong> — each requiring a thoughtful, tailored approach to applications.</p>
+    <p>You will receive each client's CV along with a structured AI-assisted workflow for adapting it per role. This is not a bulk-apply position. Quality, relevance, and care matter above all. You are expected to think critically about each opportunity before applying — the right role for the right person, applied to properly.</p>
+    <p>This is an ideal role for someone who is organised, tech-comfortable, and motivated by results. The bonus structure rewards you directly for outcomes.</p>
+  </section>
+
+  <!-- Client Profiles -->
+  <section>
+    <h2>The Two Clients</h2>
+    <ul>
+      <li><strong>Client A — Customer Success Manager:</strong> Experienced in SaaS/app support, user onboarding, and client retention. Applications should target CSM, Account Management, and Client Services roles at tech companies and startups. Cover letters and CV tailoring must reflect soft skills, communication, and relationship management.</li>
+      <li><strong>Client B — Full Stack Developer:</strong> Technical background across frontend and backend development. Applications should target Software Engineer, Full Stack, or Web Developer roles. Tailoring must highlight relevant tech stacks, frameworks, and project experience specific to each job description.</li>
+    </ul>
+  </section>
+
+  <!-- Responsibilities -->
+  <section>
+    <h2>What You'll Do</h2>
+    <ul>
+      <li>Research and identify suitable job openings for each client separately — roles must genuinely match their background and goals</li>
+      <li>Tailor each client's CV individually for every application using a provided AI-assisted workflow (Claude) — no copy-pasting the same CV everywhere</li>
+      <li>Use good judgment to assess whether a role is worth applying to before proceeding</li>
+      <li>Submit applications carefully and accurately — filling in all required fields, writing role-specific cover letters where needed</li>
+      <li>Maintain a clear, organised log of all applications per client (role, company, date, status)</li>
+      <li>Proactively flag relevant opportunities and ask smart questions when genuinely needed — but work independently the rest of the time</li>
+      <li>Report updates to both clients regularly without needing to be chased</li>
+    </ul>
+  </section>
+
+  <!-- Requirements -->
+  <section>
+    <h2>What We're Looking For</h2>
+    <ul>
+      <li>Comfortable using AI tools (Claude, ChatGPT, or similar) to assist with CV tailoring and drafting — prior hands-on experience preferred</li>
+      <li>Strong written English — able to craft professional, role-specific application materials</li>
+      <li>Able to understand the difference between a Customer Success role and a Developer role, and apply accordingly</li>
+      <li>Organised and detail-oriented — able to manage two separate pipelines simultaneously without mixing them up</li>
+      <li>Reliable, self-directed, and capable of working independently with minimal hand-holding</li>
+      <li>Familiarity with job boards: LinkedIn, Indeed, Rozee.pk, and others</li>
+      <li>Exercises judgment — knows when to ask a question and when to just get on with it</li>
+    </ul>
+  </section>
+
+  <!-- Bonus Structure -->
+  <section>
+    <h2>Bonus Structure</h2>
+    <ul>
+      <li>Fixed monthly retainer: PKR 50,000 regardless of outcomes</li>
+      <li>Additional bonus paid for every interview invitation secured for either client</li>
+      <li>Bonus amount to be discussed and agreed upon before starting</li>
+    </ul>
+  </section>
+
+  <!-- Apply -->
+  <div class="apply-box">
+    <div>
+      <div class="apply-text">Interested? Get in touch.</div>
+      <div class="apply-sub">Share your background and why you'd be a good fit</div>
+    </div>
+    <a class="apply-tag" href="mailto:usama@orbitalaid.com?subject=Application%20%E2%80%93%20CV%20Application%20Specialist&body=Hi%2C%0A%0AI%20came%20across%20your%20job%20posting%20for%20the%20CV%20Application%20Specialist%20role%20and%20would%20love%20to%20apply.%0A%0AHere%27s%20a%20brief%20overview%20of%20my%20background%20and%20why%20I%27d%20be%20a%20good%20fit%3A%0A%0A%5BYour%20introduction%20here%5D%0A%0ALooking%20forward%20to%20hearing%20from%20you.%0A%0ARegards%2C%0A%5BYour%20Name%5D">Apply Now</a>
+  </div>
+
+  <p class="footer">Remote position · Rawalpindi / anywhere in Pakistan welcome · Immediate start preferred</p>
+
+</div>
+</body>
+</html>
